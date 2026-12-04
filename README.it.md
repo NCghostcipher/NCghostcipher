@@ -101,6 +101,7 @@ I progetti comprendono documentazione bilingue, guide di installazione e spiegaz
 ## Contatti
 
 [![GitHub](https://img.shields.io/badge/GitHub-NCghostcipher-101C2C?style=for-the-badge&logo=github&logoColor=00C8FF)](https://github.com/NCghostcipher)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-101C2C?style=for-the-badge&logo=linkedin&logoColor=00C8FF)](https://www.linkedin.com/in/nicol%C3%B2-carotenuto/)
 
 ---
 

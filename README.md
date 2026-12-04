@@ -1,4 +1,4 @@
-﻿<h1 align="center">Nicolò Carotenuto</h1>
+<h1 align="center">Nicolò Carotenuto</h1>
 
 <h3 align="center">
 Software Development | Cybersecurity | IT & Networking
@@ -20,11 +20,11 @@ Software Development | Cybersecurity | IT & Networking
 
 Passionate about technology, software development and cybersecurity, with practical experience in programming, database management and software projects.
 
-Interested in problem-solving, teamwork and technological innovation, with a strong commitment to continuous learning.
+Interested in problem-solving, teamwork and technological innovation, with initiative and a strong commitment to continuous learning.
 
 ## Technical Skills
 
-### Programming Languages
+### Languages & Technologies
 
 ![Java](https://img.shields.io/badge/Java-101C2C?style=for-the-badge&logo=openjdk&logoColor=00C8FF)
 ![Python](https://img.shields.io/badge/Python-101C2C?style=for-the-badge&logo=python&logoColor=00C8FF)
@@ -45,6 +45,7 @@ Interested in problem-solving, teamwork and technological innovation, with a str
 ![Wireshark](https://img.shields.io/badge/Wireshark-101C2C?style=for-the-badge&logo=wireshark&logoColor=00C8FF)
 ![Cloudflare](https://img.shields.io/badge/Cloudflare-101C2C?style=for-the-badge&logo=cloudflare&logoColor=00C8FF)
 ![VS Code](https://img.shields.io/badge/VS_Code-101C2C?style=for-the-badge&logoColor=00C8FF)
+![NetBeans](https://img.shields.io/badge/NetBeans-101C2C?style=for-the-badge&logo=apachenetbeanside&logoColor=00C8FF)
 
 ## Cybersecurity
 
